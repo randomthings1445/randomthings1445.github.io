@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>randomthings1445 // Generative Physics & Algorithm Lab</title>
+  <meta name="description" content="Interactive real-time Boids, N-Body Gravity, Gray-Scott Reaction-Diffusion, and Maze Pathfinding sandbox." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stage"></canvas>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <span class="brand-name">randomthings1445</span>
+      <span class="brand-tag">LAB</span>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Simulations">
+      <button class="tab active" data-sim="boids" role="tab" aria-selected="true">
+        <span class="key">1</span> Boids Swarm
+      </button>
+      <button class="tab" data-sim="gravity" role="tab" aria-selected="false">
+        <span class="key">2</span> N-Body Gravity
+      </button>
+      <button class="tab" data-sim="rd" role="tab" aria-selected="false">
+        <span class="key">3</span> Reaction-Diffusion
+      </button>
+      <button class="tab" data-sim="maze" role="tab" aria-selected="false">
+        <span class="key">4</span> Maze Pathfinding
+      </button>
+    </nav>
+
+    <div class="meta">
+      <span id="fps-badge" class="badge">60 FPS</span>
+      <a class="gh-link" href="https://github.com/randomthings1445" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <aside class="panel" id="controls-panel">
+    <div class="panel-header">
+      <div>
+        <h1 id="sim-title">Boids Swarm</h1>
+        <p id="sim-hint">Move cursor to attract · Hold click to repel</p>
+      </div>
+      <button id="toggle-panel" class="icon-btn" title="Collapse controls" aria-label="Collapse controls">−</button>
+    </div>
+
+    <div class="panel-body" id="panel-body">
+      <div id="sim-controls" class="controls-grid"></div>
+
+      <div id="sim-stats" class="stats-row"></div>
+
+      <div class="actions">
+        <button id="btn-pause" class="btn primary">Pause <kbd>Space</kbd></button>
+        <button id="btn-reset" class="btn">Reset <kbd>R</kbd></button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
